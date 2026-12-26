@@ -1,0 +1,18 @@
+# Keep existing project repositories independent.
+/01-LEARNING/DR-CHUCK/Programs/
+/01-LEARNING/DR-CHUCK/Projects/
+
+# Do not republish downloaded course materials or sample data.
+/01-LEARNING/DR-CHUCK/PG4E Slides/
+/01-LEARNING/DR-CHUCK/PY4E Slides/
+/01-LEARNING/DR-CHUCK/The Python Mega Course Build 10 Real World Applications/
+/01-LEARNING/DR-CHUCK/PY4E-Learning-Workspace/PY4E-Learning-Workspace/PY4E/ex_7.2/mbox-short.txt
+
+# Local environments and generated files.
+**/__pycache__/
+**/.venv/
+**/venv/
+*.py[cod]
+.env
+.env.*
+!.env.example

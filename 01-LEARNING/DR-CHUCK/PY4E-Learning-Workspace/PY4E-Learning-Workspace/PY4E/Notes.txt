@@ -1,0 +1,165 @@
+Variable - is a data storer tjat is given a name by you the programmer , that when time gos you will call the data that that is stored with that name
+ Now programmers use a name that most best describes what they intend to store in it.
+
+ Assignment Stste - we assign a value to a variable using assign statement (=)
+
+
+TYpe conversions
+In an expression statement when you put an integer awith a floating point - the int is converted to a float.
+
+We use built-in function int() and float()
+
+Integer division produces a floating point result
+
+String conversionsWe can use int() and float() to convert betweenstrings and int'says
+
+User input 
+We user input() function, to pause and read data of the user onto python.
+n.b input() function will alwasy bring a string (always)
+
+Converting user input
+When we want to read a no that the user has typed, we must first convert it from a string to a no using type conversion function.
+
+
+
+
+
+
+Multi way decisions ( ELIF)
+- says if the conditions werent true,, then try this
+
+Def Function like an if,for and while state end with a colon :
+and Two statements make up this function.
+
+We define it once and can use it twice,
+
+The end of an Invocation is a return value ( Function)
+
+Loops refers to a language constructs that are used to repeatedly execute - while Iteration is the process of doing something repeatedly.( meaning how many times the loop ran over and over)
+
+Breaking out of a loop end the current loop but then jumps to the next statement following the loop.
+
+We have three types
+- None type which has one value in it a special marker (none constant) having one value
+- Boolean has True/False 
+- Floating point has an infinite no- of values along with intergers.
+
+
+12/11/26
+
+CTRL +SHIFT 2 - Wow was tired of always having to move to the mouse t change folder view large. Good 
+
+SO going foward should Explore setting it permanent on the folder.
+
+
+ni command promt in powershell - So was working PY$E no internet and was working with both command and visual studio to also write code but command to run it. So had to create file in command from vi that im used to "ni" trial and error, lol.
+
+
+
+
+12/12/26
+
+Its Saturday today and its my day off but decided to do some small sessions nyana of Programming then Ground Breakers, its like im thirsting to do it. 
+
+Fixed a mistak  e i hadn't seen i had ex 2.2
+
+12/14/26
+
+Ex 3.1
+ 
+SO from line 11 to 13 then fixing line 17 
+The confusion was on the calculating the overtime that firstly to get hours and rate (overtime)
+Line 17 puts both variables in the same condition choosing from the input.
+
+
+Learning how to edit a file change from 3.2 to 3.2 on powershell
+
+Was just writting conditional states ment s with out : 
+
+Just Thought right now to have Pseaudo and flowchart of these
+
+Review Vid
+ - No stating what Pseaudo and Flowchart are 
+ - No participation
+ - Guiding also 
+
+I just submitted the video 
+
+
+12/15/26
+
+Well Today had an early morning 12 am - which i decided to work on MME which interupted my MP
+for the Morning 6 am (3 hour session) which i worked from 7 thirty.
+Tried thou to work an hour before 9, which mme was now taking my attention - so i decided to close MP
+
+So left off ex 4.6 with an error line str and int > 40
+
+
+12/16/26
+
+WoW WOw Py4e 4.6 
+
+As i left yesterday coming to today:
+ - Fixed vscode not logging in
+ - Realised that 08 a.m for MMe just see if entry is coming or showing not working.
+ - Yeesh kanti to fix indentations can have so much results on the code.
+ - Feyman is how i get to make notes or come to notes daily. One topic at a time.
+ - Ooh yes Functions learned again today - man it was nice seeing that i can enjoy defining as i meet the practicals.
+
+
+if i wasnt able to finish in time - continue next day left off.
+
+
+12/18/26
+
+Coming from an off day - Thursday
+
+- Wifi Down, No ELectricity
+- Recorded py4e but corrupted audio
+- Late coming today + 45 min 
+- sorted the folder system in MP especially master!
+
+
+12/19/26
+
+- Was late again starting to work. Came to desk on time, stillfiguring what i should stick as in background pod or Work bedmusic.
+- 4.6 I looked at code and a question arose - what would happen if i change that. @ first  i was reluctant eish break code code etc. I then broke it " ValueError: could not convert string to float: 'Enter Hours: ' "
+- Asked Chat but as it was thinking i looked an ddecided to explore a change which worked.
+- Handle input error also 
+
+5.2
+- As you understand the exercises then stamp it with that theory on your notes
+- Had to interupt a while loop ddint know how to - ctrl + c
+- exit — terminates the entire script or PowerShell session altogether, not just the loop
+- O yeah i dont know if i mentioned this but yeah starting to open notes before commencing any work is it. - Check previous day note the note for today etc, plus nje it takes us back to note taking Journing as a programmer you need to note.
+- Yeeesh the hold up was in the working which the auto grader wasnt't alligning. So mental change needed what is required Outcome as the "desire output" then navigate to there. Yeesh i tot something i cant see is wrong.
+- editor was on read only mode , had to open new tab edit save.
+
+
+12/21/26
+
+- I had saved a file int he wrong folder now needed to move it in Powershell.
+- Its says Move-Item -Path C:\Temp\report.txt -Destination C:\Archive\2026-report.txt
+- -Path C:\desktop\
+
+12/22/26
+- Yeesh another day of changing a few there
+- Something wasnt quiet right in MP had to, well it came Work!
+- That which comes and suffering to that whichh we choose.
+- Now MP is about that being able to handle that which comes in programming world, being able to workk on a Big system and not build nothing from scratch.
+-  re aligment.
+
+- Wow 2nd session 4 pm , came back and was able to put on moving item commands no checking how it works or the difficulty earlier just thinking about what to do or how.
+- I cam e in and went straight ahead. Worked 
+-  Now move on to live in the glad off to the next oone
+- Appreciate thou.
+
+12/23/26
+- So Github, i need to start repoing day as i work since i also have notes and readme coming from here.
+- Linked in will , ooh we storing storing then winter we submit, but keep committing .
+- Preparing for work in when do ing this : That mentality going in 
+
+12/26/26
+-  Launcching a git repo to start commiting daily.
+
+ 

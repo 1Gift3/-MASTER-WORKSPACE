@@ -1,0 +1,6 @@
+Course,Unit / lesson,Official URL,Status,Date started,Date completed,Confidence (1-5),Evidence path,Next action,Notes
+PY4E,Getting Started / first course topic,https://www.py4e.com/,Not started,,,,01-LEARNING/DR-CHUCK/PY4E/,Open the current official course sequence and begin the first lesson,Starting course
+DJ4E,Django for Everybody,https://www.dj4e.com/,Not started,,,,01-LEARNING/DR-CHUCK/DJ4E/,Begin after Python foundations are sufficient,Integrated project application
+PG4E,PostgreSQL for Everybody,https://www.pg4e.com/,Not started,,,,01-LEARNING/DR-CHUCK/PG4E/,Study alongside or after relevant Django/database topics,Database foundation
+WA4E,Web Applications for Everybody,https://www.wa4e.com/,Not started,,,,01-LEARNING/DR-CHUCK/WA4E/,Use as complementary study; map overlap first,Optional complementary path
+CC4E,C Programming for Everybody,https://www.cc4e.com/,Not started,,,,01-LEARNING/DR-CHUCK/CC4E/,Schedule when core pathway is established,Broader computing
