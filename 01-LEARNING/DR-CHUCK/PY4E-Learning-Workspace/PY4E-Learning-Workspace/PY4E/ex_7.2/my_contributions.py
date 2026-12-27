@@ -22,7 +22,8 @@ for line in fh:
     count = count +1
     total = total + number
 
-
+# tells the system you're done with the file, frees the buffer, and makes the file object unusable (any further .read()/.write() will raise ValueError)
+# 
 fh.close()
 
 #print('Count:', count)
