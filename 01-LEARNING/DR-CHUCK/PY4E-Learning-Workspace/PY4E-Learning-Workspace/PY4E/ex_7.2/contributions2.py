@@ -1,8 +1,8 @@
-from numpy import number
+#from numpy import number
 
 
-fname = input('Enter file name:')
-fh = open(fname)
+#fname = input('Enter file name:')
+fh = open('mbox-short.txt')
 
 count = 0 
 tot = 0.0
@@ -15,7 +15,8 @@ for line in fh:
         tot = number + tot 
         count = count + 1
 
-average = tot/count
-print('Average spam confidence:', average)
+# Can also put the calculations by print
+# average = tot/count
+print('Average spam confidence:', tot/count)
 
 

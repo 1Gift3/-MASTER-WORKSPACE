@@ -160,6 +160,36 @@ Coming from an off day - Thursday
 - Preparing for work in when do ing this : That mentality going in 
 
 12/26/26
--  Launcching a git repo to start commiting daily.
 
+-  Launcching a git repo to start commiting daily.
+- Set up `MASTER-WORKSPACE` as the main workspace repository and connected it to `https://github.com/1Gift3/-MASTER-WORKSPACE`.
+- The repo was public, so I chose to publish the eligible workspace notes, learning code, trackers, and project documentation.
+- The workspace has several separate Git repositories inside it. Those project repositories keep their own Git history and remotes; they are not part of the outer workspace repo.
+- Added a `.gitignore` so the workspace repo leaves those project repos, downloaded course videos/slides, the Python Mega Course download, sample course data, virtual environments, and local `.env` files out.
+- Added a daily Git routine to the main `README.md` and to the after-session checklist in `00-START-HERE/LEARNING-WORKFLOW.md`.
+- The first workspace commit is `384b510` (`Track workspace baseline and daily workflow`). It contains 91 eligible files and preserves the GitHub repo's existing starter commit.
+- The first push attempt failed because this terminal did not have valid GitHub credentials. After signing in, I ran `git push`; the remote now has commit `384b510`.
+
+Daily workspace routine (run commands from the `MASTER-WORKSPACE` folder):
+1. `git status --short` — see what changed.
+2. `git add -A` — stage changes not excluded by `.gitignore`.
+3. `git diff --cached` — review exactly what will be shared.
+4. `git diff --cached --check` — check for whitespace problems.
+5. `git commit -m "Learning: record YYYY-MM-DD progress"` — save a checkpoint.
+6. `git push` — send it to GitHub.
+
+If I worked inside one of the separate project repositories, I need to run Git there too; the workspace repo does not include those folders. Since the workspace GitHub repo is public, do not commit passwords, keys, or private information.
  
+
+- Changed my times to 2 hour for MP with 30, 30, 45, 15 min sections.
+- Did First day today doing my reps which was 1 but done.
+- Seeing different way to getting the same results but i want the 
+
+12/27/26
+
+- ALmost forgot today as i started, wanted to take it where i left off - working the excercise. But its a new day the process start over the reps begin then youll take it where you left off when that time comes.
+- != not equal to 
+- Why am i moving on when theres still something needing attention.
+- The guardian comes before.( A protection or protected area)
+- Some confusion with me when coming to iteratiion was that when maybe using try: i want to automatically have except but not here its Try: but for: follows 
+- 
