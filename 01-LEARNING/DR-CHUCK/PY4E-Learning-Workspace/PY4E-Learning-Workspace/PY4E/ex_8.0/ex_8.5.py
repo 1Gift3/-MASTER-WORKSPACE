@@ -1,1 +1,0 @@
-file = open('mbox-short.txt').read()

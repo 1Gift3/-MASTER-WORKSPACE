@@ -209,4 +209,11 @@ If I worked inside one of the separate project repositories, I need to run Git t
 - Yeeesh i hadnt know on the drag and drop found out last week but forgot again this week, but its back
 - So dr chuck does offer i believe is the mentality when doing it.
 - Get thos first before we we get into others which will change.
--  
+
+- We cannot call or ask for words sub zero[0] when there are no words Thats where the guardian came in.
+- Yeesh now Chuck seems to be taking one deeper
+ - Before using list methods and operators, you should read the documentation carefully and then test them in interactive mode
+-  Using sort inside the loop is less effecient as it runs repeatedly, sorting once after collection is way Better.
+-  opening a file always returns a handle handle
+-  Yeeesh the continue statements logi how it go's was challenging this session but worked around it.
+-  couple of sessions to finish this 8.4
