@@ -217,3 +217,17 @@ If I worked inside one of the separate project repositories, I need to run Git t
 -  opening a file always returns a handle handle
 -  Yeeesh the continue statements logi how it go's was challenging this session but worked around it.
 -  couple of sessions to finish this 8.4
+
+- Session iii 
+- Taking short break s of an hour or so, but realised that even those hours eith i spend on MME or GB 
+- What i mean MME doesnt need my all day in it nah and GB well the editing can take an hour intervals
+- so either just 1 hour on MMe checking or working anchor with Homeywork sreen shots maybe then the rest or the rest can be in GB
+- When Learning in the Session - Need to learn Dr chucks way - as he offered fragements.
+- So Learning , Is dr chucks way which also includes documentation and videos explaining or going thru : two types of video explaining the concept and the exercise.
+- NOTE this come back again when building smalll programs, same process again.
+ - Docs, or Dr chuck going thru the topic (e.g functions)
+ - what you trying to build or e.gs ( code bases)
+ - then Abashwe.
+- Seemed a short version this one more an hour 1.5, spent few mins i think in code base as i had already.
+-  
+
