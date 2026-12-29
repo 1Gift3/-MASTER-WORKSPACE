@@ -242,4 +242,33 @@ If I worked inside one of the separate project repositories, I need to run Git t
 - Yeeesh i changed names on this dict exercise but wsnt getting the correct results
 - It was confusing cause i used segmented code, but the issue was the capitals on my 'From'
 - Well fixed the attribute - but now it duplicates the name and count along with smallest to Big
-- 
+- Need to update my powershell in github !
+
+Session ii
+
+- Was a Dog on fight today
+- The use of the get method to simplify this counting loop ends up being a very commonly used “idiom” in Python and we will use it many times in the rest of the book
+- Documentation is important just go thru it, along with things we used in the code so that you are aware of them
+- Dude forget not the Debugging part
+-  jUst learned that i can upgrade withou github but update straight from shell
+ - but first close all pwsh wondows before upgrading then reopen
+This is notes provided from my comments in code by Chat
+
+- Exercise 9.4: an open file is a handle, not a complete string, so split it line by line with `for line in fhandle:` instead of calling `fh.split()`.
+- The line split creates a list of words. `words[1]` is the email address for a normal `From` sender line.
+- A guardian must run before `words[1]`: `if len(words) < 2: continue`. This prevents an index error when a line does not contain a second word.
+- A file message is a Python string, so line and string methods only work on text values. `len()` checks the number of items in a list or characters in a string.
+- `histogram` is a dictionary that stores email addresses as keys and their occurrence counts as values.
+- For a first occurrence, add the key with a count of `1`: `histogram[email] = 1`.
+- For later occurrences, increment the existing count: `histogram[email] += 1`.
+- The `get` idiom also counts dictionary entries: `counts[email] = counts.get(email, 0) + 1`.
+- `counts.get(email, 0)` returns the email's existing count, or `0` when the email is not in the dictionary yet. The `+ 1` increments it.
+- `counts` is the dictionary name. `counts[email]` is the count associated with the current email key. Changing this assignment name is not the same as changing the email key.
+- The name can change while the loop reads new email addresses; the count is stored back under `counts[email]`, and repeat appearances update that email's existing value rather than renaming the key.
+- `for name, count in counts.items():` reads both parts of each dictionary entry. `name` is the email key and `count` is its value.
+- To find the largest count, track `bigword` and `bigcount`, and update them only when `count > bigcount`.
+- Comparing `count > bigcount` works after `bigcount` has a real value. When both are `None`, use the `None`/first-item guard.
+- Mistake: `if not line.startswith("From")` is too broad because it also accepts `From:` header lines. This duplicated the sender counts.
+- In `code_base.py`, use `if not line.startswith("From ")` to select real sender lines only. The space makes the distinction clear.
+- Mistake: writing a variable name with incorrect capitalization or changing `count`/`counts` inconsistently makes the code harder to follow and can produce wrong or duplicate results.
+-  
