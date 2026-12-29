@@ -222,12 +222,24 @@ If I worked inside one of the separate project repositories, I need to run Git t
 - Taking short break s of an hour or so, but realised that even those hours eith i spend on MME or GB 
 - What i mean MME doesnt need my all day in it nah and GB well the editing can take an hour intervals
 - so either just 1 hour on MMe checking or working anchor with Homeywork sreen shots maybe then the rest or the rest can be in GB
-- When Learning in the Session - Need to learn Dr chucks way - as he offered fragements.
+- When Learning in the Session - Need to learn Dr chucks way - as he offere code fragements.
 - So Learning , Is dr chucks way which also includes documentation and videos explaining or going thru : two types of video explaining the concept and the exercise.
 - NOTE this come back again when building smalll programs, same process again.
  - Docs, or Dr chuck going thru the topic (e.g functions)
  - what you trying to build or e.gs ( code bases)
  - then Abashwe.
 - Seemed a short version this one more an hour 1.5, spent few mins i think in code base as i had already.
--  
 
+
+12/29/26
+
+- When coming here in reps you start from your previous notes
+- Take a day off after two days
+- well i came back 9 15 after i took a break, well first was suffering withdrawals which i used cayenne then yesterday i knew i was craving Soda. Went and bought some which the feeling was now abit better.
+- Its tue's so what 3rd day rest?
+- Learning - Py4e vids, Py4e reference ( Text book) and your notes.
+- defaultin a file if len(fname) < 1 : fname = 'clown.txt'
+- Yeeesh i changed names on this dict exercise but wsnt getting the correct results
+- It was confusing cause i used segmented code, but the issue was the capitals on my 'From'
+- Well fixed the attribute - but now it duplicates the name and count along with smallest to Big
+- 
