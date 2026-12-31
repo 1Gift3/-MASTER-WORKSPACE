@@ -250,8 +250,10 @@ Session ii
 - The use of the get method to simplify this counting loop ends up being a very commonly used “idiom” in Python and we will use it many times in the rest of the book
 - Documentation is important just go thru it, along with things we used in the code so that you are aware of them
 - Dude forget not the Debugging part
--  jUst learned that i can upgrade withou github but update straight from shell
+-  jUst learned that i can upgrade without github but update straight from shell
+ - winget upgrade --id Microsoft.PowerShell
  - but first close all pwsh wondows before upgrading then reopen
+
 This is notes provided from my comments in code by Chat
 
 - Exercise 9.4: an open file is a handle, not a complete string, so split it line by line with `for line in fhandle:` instead of calling `fh.split()`.
@@ -271,4 +273,21 @@ This is notes provided from my comments in code by Chat
 - Mistake: `if not line.startswith("From")` is too broad because it also accepts `From:` header lines. This duplicated the sender counts.
 - In `code_base.py`, use `if not line.startswith("From ")` to select real sender lines only. The space makes the distinction clear.
 - Mistake: writing a variable name with incorrect capitalization or changing `count`/`counts` inconsistently makes the code harder to follow and can produce wrong or duplicate results.
--  
+
+12/31/26
+
+- Off day yesterday after two days, it hink last i realised that after two days i force too much
+- 2morow we must register the python ai by dr chuck 
+- the updating shell last did not pass as it said something about getting new features first
+- Oooh we use [] square brackets  to add itemts in the dictionary 
+- I see something to continue in this python Journey 
+ - Once done with Dr chucks lessons  as we move to code base
+ - 1. same python exercises ( learning) or vids or documentation provided by him
+ - 2. codebase of what you building - contact book.help request logger.help request logger.capability register.Location distance checker. Request status checker. search programme. CSV record manager. simple matching ewngine
+ - 3. Systems your system you building.
+-  Here is this histogram again, last when i saw it in some1 code they had labelled it as a dict ( i dont know why i thought its just a nameing). Even thous i check couldnt understand it
+ - Chcuck says , which is a statistical term for a set of counters (or frequencies).
+- Dictionary is One of the common uses of a dictionary is to count the occurrence of words in a file with some written text.
+- Lets go again for the next session, even thou you want to comment or notes after....Actually
+ - comment on the code as you do, then notes is your notes which at the end youll add the chat gathered one.
+
