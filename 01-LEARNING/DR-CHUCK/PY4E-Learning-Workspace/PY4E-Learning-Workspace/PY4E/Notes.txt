@@ -291,3 +291,14 @@ This is notes provided from my comments in code by Chat
 - Lets go again for the next session, even thou you want to comment or notes after....Actually
  - comment on the code as you do, then notes is your notes which at the end youll add the chat gathered one.
 
+
+Session ii
+
+- Tuples a sequence of values like lists, storing key value pairs. Stored in it can be anytype and they are indexed by int
+- The battle still continues : Lord you made it difficult so that It can only be you.
+- Wow i ddont know this that to create it Tuples a comma should be included t1 = ('a',)
+-  Also to create one we can use a built in function Tuple
+- pylance configure has been showing up 
+- ooh new tuple can be tuple = [] almost like dictionary {}
+
+

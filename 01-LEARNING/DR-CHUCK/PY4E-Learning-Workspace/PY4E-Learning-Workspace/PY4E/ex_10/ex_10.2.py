@@ -21,6 +21,8 @@ for line in handle:
     counts[hour] = counts.get(hour, 0) + 1
 #    print(counts[hour])
 
+# yes Chuck here ddnt just create a new tuple but already computing as creating.
+# So Chuck on his code knowing that we cant sort a tuple created a new list with already, assigning the dictionary 
 lst = list(counts.items())
 lst.sort()
 
