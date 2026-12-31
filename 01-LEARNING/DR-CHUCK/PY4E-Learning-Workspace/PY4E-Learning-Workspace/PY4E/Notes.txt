@@ -301,4 +301,11 @@ Session ii
 - pylance configure has been showing up 
 - ooh new tuple can be tuple = [] almost like dictionary {}
 
+Session iii
 
+- Thinking on trying something different since realisng that ooh it might be the typing that i enjoy to commence with it, then maybe code or learn then back to typing
+- Need to check this config exclude
+- I reaaly lol what makes me angry - is that which you were born to do
+- vscode chat helped me to - added Pylance excludes in settings.json for the separate Programs and Projects trees, downloaded course materials, and common cache/environment folders. I didn’t change your notes, so that reminder is still there.
+- Eish you know that tiny hinder took me off road abit plus abit of some anger, i decided to put on 
+-  
