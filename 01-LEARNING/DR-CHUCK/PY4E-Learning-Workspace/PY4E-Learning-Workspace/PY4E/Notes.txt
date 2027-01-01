@@ -305,7 +305,20 @@ Session iii
 
 - Thinking on trying something different since realisng that ooh it might be the typing that i enjoy to commence with it, then maybe code or learn then back to typing
 - Need to check this config exclude
-- I reaaly lol what makes me angry - is that which you were born to do
+- I reaally.... lol what makes me angry - is that which you were born to do
 - vscode chat helped me to - added Pylance excludes in settings.json for the separate Programs and Projects trees, downloaded course materials, and common cache/environment folders. I didn’t change your notes, so that reminder is still there.
 - Eish you know that tiny hinder took me off road abit plus abit of some anger, i decided to put on 
--  
+-  Now back to Upgrades 
+ - A newer version was found, but the install technology is different from the current version installed. Please uninstall the package and install the newer version.
+ 
+
+01/01/27
+
+- Yei Nazo ke. 
+- It wasnt an easy day really but im glad im here for a session of today.
+- Waiver Not - Keep going and Keep your reps
+- The config was sorted
+-  Regular expressions , i tried that typing first which was 30 as i try to understant, come what felt like a repeat but it was codebase on the very code iv e typed. Then the actual system
+- might need to re-do again
+- Its its own Language this 1
+
